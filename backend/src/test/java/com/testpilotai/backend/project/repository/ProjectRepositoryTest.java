@@ -12,7 +12,6 @@ import org.springframework.transaction.annotation.Transactional;
 
 import com.testpilotai.backend.config.TestcontainersConfiguration;
 import com.testpilotai.backend.project.entity.Project;
-import com.testpilotai.backend.repository.ProjectRepository;
 
 import jakarta.persistence.EntityManager;
 
